@@ -12,18 +12,18 @@ Your overall grade for this course will be based on the following components.
 Your end-of-semester grade will be calculated as follows. Please note that the instructor does reserve the right to curve class grades at the end of the semester.
 
 **Point range | Grade**
-930-1000 | A
-900-929 | A-
-885-899 | B+
-830-884 | B
-800-829 | B-
-785-799 | C+
-730-784 | C
-700-729 | C-
-685-699 | D+
-630-684 | D
-600-629 | D-
-599 and below F
+* 930-1000 | A
+* 900-929 | A-
+* 885-899 | B+
+* 830-884 | B
+* 800-829 | B-
+* 785-799 | C+
+* 730-784 | C
+* 700-729 | C-
+* 685-699 | D+
+* 630-684 | D
+* 600-629 | D-
+* 599 and below F
 
 
 ## Assignments
