@@ -1,5 +1,5 @@
-
-###Diigo: [Steven King](https://www.diigo.com/user/steven_king)
+###Diigo: 
+[Steven King](https://www.diigo.com/user/steven_king)
 I use Diigo (previously I used Delicious) religiously and it is a great place for you to keep up with new and changing information in the industry.
 
 
