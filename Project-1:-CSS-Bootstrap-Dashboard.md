@@ -14,6 +14,6 @@ For this project to remain on schedule you have until Sunday Feb 2rd before midn
 * Graph in the middle can be an image
 * Bottom three ad-like boxes content can be an image but rounded white box should be html.   
  
-Upload your entire project onto your web server as well as push all code to GitHub.  Submit a link to your live project as well as the Git Hub Code as a reply to my Issue..
+Upload your entire project onto your web server as well as push all code to GitHub.  Submit a link to your live project as well as the Git Hub repo as a reply to my [Issue](https://github.com/steven-king/j586/issues/2).
 
  
