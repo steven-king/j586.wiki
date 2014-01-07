@@ -25,3 +25,7 @@
 
 #### Class 7: 1/29/14 Wednesday
 * jQuery continued
+
+### PROJECT 1: 2/2/14 Before Midnight Sunday Night
+CSS BOOSTRAP DASHBOARD
+
