@@ -1,4 +1,4 @@
-### Class 1: 1/8/14 Wednesday 
+#### Class 1: 1/8/14 Wednesday 
 * Introduction
 * About Class
 * GitHub Account
