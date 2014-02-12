@@ -21,12 +21,13 @@ Your previous assignments have placed emphasis on the code but this project the 
 Requirements:
 Use Bootstrap and a jQuery plugin.
 It must be responsive 
-Potential Slider Plugins: * [8 jQuery Sliders](http://webdesignledger.com/resources/8-responsive-jquery-slider-plugins)
+Potential Slider Plugins: 
+* [8 jQuery Sliders](http://webdesignledger.com/resources/8-responsive-jquery-slider-plugins)
 * [BX Slider](http://bxslider.com/)
 * [Responsive Slides](http://responsiveslides.com/)
 
 Potential Quiz Plugins:
-[Mother Jones News Quiz](https://github.com/motherjones/newsquiz)
+* [Mother Jones News Quiz](https://github.com/motherjones/newsquiz)
 * [Slick Quiz](https://github.com/jewlofthelotus/SlickQuiz)
 
 **Previous Examples:**
