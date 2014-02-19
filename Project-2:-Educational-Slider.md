@@ -32,7 +32,7 @@ Potential Quiz Plugins:
 
 **Previous Examples:**
 
-* [Leaves}(http://melissabordendesign.com/static/bootstrap-3.0.0/slider/)
+* [Leaves](http://melissabordendesign.com/static/bootstrap-3.0.0/slider/)
 * [Baseball](http://mindyj.com/j586/Project2/)
 * [Historical Presidential Ad Timeline](http://nicktheandersen.com/j586final/)
 * [Rain Forest Slider and roll over](http://julie-crimmins.com/_crimminsfinalproject/)
