@@ -22,4 +22,8 @@ Style Guides [app.box.com/s/xhehcedqlelnvrypmk6y](http://app.box.com/s/xhehcedql
 * The Washington Post
 * San Diago Union Tribune   
  
-Example: caseymmiller.com/j586/Project%202%20Final/Entireindex.html caseymmiller.com/j586/Project%202%20Final/BankData.xml caseymmiller.com/j586/Project%202%20Final/ClosedBanks.xml  
+Examples: 
+[caseymmiller.com/j586/Project%202%20Final/Entireindex.html](http://caseymmiller.com/j586/Project%202%20Final/Entireindex.html)
+[http://mindyj.com/data/](http://mindyj.com/data/)
+[http://www.maeganclawges.com/586project3/](http://www.maeganclawges.com/586project3/)
+[http://melissabordendesign.com/static/DataProject/](http://melissabordendesign.com/static/DataProject/)
