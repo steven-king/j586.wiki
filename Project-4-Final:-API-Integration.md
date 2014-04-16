@@ -16,8 +16,7 @@ Previous Examples:
 * http://www.unc.edu/~khanm/eiffeltowermashup/
 * http://alexandrafortune.com/static/final/
 
-All projects due before noon on the last day of class, Wednesday, April 30 at 9am. (Last Class)
-
-
+All projects due at 11:59pm on, Wednesday, April 30.
+You can show your project on the exam time of May 5th 9am.
 
 https://www.mashape.com/
