@@ -4,7 +4,7 @@ Find an issue, event or news situation that is ideal for a mashup. You will need
 
 * Responsive design
 * Must be made of at lease 3 services
-* Integrate twitter in some way
+* Integrate twitter API in some way. This cannot be the widget.
 * Integrate photos dynamically (news, instagram, flickr, other)
 * Integrate some mapping technology
 * As with all of your previous projects there is a burdon of great storytelling presentation.
