@@ -1,4 +1,4 @@
-**DUE: Sunday Jan 26th at 11:59pm**
+**DUE: Monday, Sept 8th 11:59pm**
 
 Professional interactive designer Elliott Munoz has provided a full color comprehensive design that has been approved by the client.  
  
