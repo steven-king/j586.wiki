@@ -16,6 +16,13 @@ NO LATE ASSIGNMENTS WILL BE ACCEPTED unless special arrangements are made prior 
 
 It is expected that each student in this course will conduct himself or herself within the guidelines of the UNC honor code. All academic work should be done with the high level of honesty and integrity this university demands.
 
+## Values and Competencies of this Course
+
+* Understand concepts and apply theories in the use and presentation of images and information;
+* Demonstrate an understanding of professional ethical principles and work ethically in pursuit of truth, accuracy, fairness and diversity;
+* Think critically, creatively and independently;
+* Apply tools and technologies appropriate for the communications professions in which they work.
+
 ## Class Time Organization
 
 Each class will consist of lecture/demonstration and lab time. In most cases students will use lab time to begin work on an assignment that is related to the class material and sometimes due the next class period. Students should plan on spending additional lab time outside of class to complete these assignments.
