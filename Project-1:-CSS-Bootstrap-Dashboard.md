@@ -1,9 +1,11 @@
-**DUE: Monday, Sept 8th 11:59pm**
+**DUE: Monday, Feb 2nd 11:59pm**
+
+
 [https://app.box.com/s/ihrdl3ta3jw7noprg1bz](https://app.box.com/s/ihrdl3ta3jw7noprg1bz)
 
 Professional interactive designer Elliott Munoz has provided a full color comprehensive design that has been approved by the client.  
  
-For this project to remain on schedule you have until Sunday Feb 2rd before midnight to complete the HTML and CSS of one page.   
+For this project to remain on schedule you have until Sunday Feb 2nd before midnight to complete the HTML and CSS of one page.   
  
 ### Requirements:   
  
