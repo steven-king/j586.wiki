@@ -5,9 +5,7 @@ The idea is that you have one image file that contains all of the smaller graphi
 1. I like to use http://spritepad.wearekiss.com/ to create the sprite and the css.
 * Drop you images on the sprite document.
 * Download the image and CSS.
-
 2. Link your new sprite style sheet.
-
-3. Make some modifications to the style sheet.
-* display:block;
+3. Make some modifications to the style sheet
+* Add .display:block
 * Reorder and make hover states.
