@@ -1,4 +1,4 @@
-**Due: 11:59 p.m on Sunday night, Sept 28th, 2014**
+**Due: 11:59 p.m on Monday night, Sept 23rd, 2015**
 
 100 Points
 
@@ -25,6 +25,7 @@ Potential Slider Plugins:
 * [8 jQuery Sliders](http://webdesignledger.com/resources/8-responsive-jquery-slider-plugins)
 * [BX Slider](http://bxslider.com/)
 * [Responsive Slides](http://responsiveslides.com/)
+
 
 Potential Quiz Plugins:
 * [Mother Jones News Quiz](https://github.com/motherjones/newsquiz)
