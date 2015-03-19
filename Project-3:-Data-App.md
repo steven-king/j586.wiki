@@ -1,4 +1,4 @@
-### DUE: Wed October 22nd at 11:59pm
+### DUE: Wed April 2nd at 11:59pm
 Using any data set from data.gov, create a data driven dashboard that accurately tells a story or shows breakdowns and collections of the data in a visual way. This dashboard should be a well designed web application that is interactive and visual. Whenever possible, data should link to outside sources.   
  
 ### Requirements:   
