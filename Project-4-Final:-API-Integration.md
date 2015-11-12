@@ -16,6 +16,6 @@ Previous Examples:
 * http://www.unc.edu/~khanm/eiffeltowermashup/
 * http://alexandrafortune.com/static/final/
 
-All projects due on the last day of class. April 23rd.
+All projects due on the last day of class. December 1st.
 
 https://www.mashape.com/
