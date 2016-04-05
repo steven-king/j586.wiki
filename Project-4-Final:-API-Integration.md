@@ -12,7 +12,10 @@ Find an issue, event or news situation that is ideal for a mashup. You will need
 Previous Examples:
 
 * http://anaclararocha.com/final/
-* http://kevinuhrmacher.com/gatsby/
+* http://katherineboliek.com/586/11-13-15/
+* http://www.christinaharford.com/static/Project4
+* http://patseelinger.com/linville-gorge/
+* http://kwboyd.com/static/project4/
 
 
 All projects due on the last day of class. December 1st.
