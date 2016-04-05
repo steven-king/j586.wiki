@@ -2,7 +2,7 @@ Find an issue, event or news situation that is ideal for a mashup. You will need
 
 ### Requirements:
 
-* Responsive design
+* Responsive design and look great on mobile and desktop
 * Must be made of at least 3 services
 * Integrate twitter API in some way. This cannot be the widget.
 * Integrate photos dynamically (news, instagram, flickr, other)
@@ -16,6 +16,7 @@ Previous Examples:
 * http://www.christinaharford.com/static/Project4
 * http://patseelinger.com/linville-gorge/
 * http://kwboyd.com/static/project4/
+* http://kierstenschmidt.com/586/Project4/
 
 
 All projects due on the last day of class. December 1st.
