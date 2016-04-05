@@ -13,8 +13,7 @@ Previous Examples:
 
 * http://anaclararocha.com/final/
 * http://kevinuhrmacher.com/gatsby/
-* http://www.unc.edu/~khanm/eiffeltowermashup/
-* http://alexandrafortune.com/static/final/
+
 
 All projects due on the last day of class. December 1st.
 
