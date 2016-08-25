@@ -7,7 +7,7 @@ Class 2:
 * Questions
 * CSS Part 2
 * Bootstrap Review
-* Assignment
+* Assignment 
 
 
 
