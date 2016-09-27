@@ -1,4 +1,4 @@
-**Due: 11:59 p.m on Monday night, October 5, 2016**
+**Due: 11:59 p.m on Wednesday night, October 5, 2016**
 
 100 Points
 
