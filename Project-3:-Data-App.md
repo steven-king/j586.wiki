@@ -1,11 +1,11 @@
-### DUE: Wed April 1st at 11:59pm
+### DUE: Wed November 2nd at 11:59pm
 Using any data set from data.gov, create a data driven dashboard that accurately tells a story or shows breakdowns and collections of the data in a visual way. This dashboard should be a well designed web application that is interactive and visual. Whenever possible, data should link to outside sources.   
  
 ### Requirements:   
  
 * Responsive Design (Bootstrap3)
 * Styles must follow one of the style guides linked below.
-* Use of Charts and Graphs (Suggest HighCharts [highcharts.com/](http://www.highcharts.com/)))
+* Use of Charts and Graphs (Suggest C3.js, or HighCharts [highcharts.com/](http://www.highcharts.com/)))
 * Featured Tabular Display of a subset of data (Top 10, Specific tag, or date)
 * Tabular Display of ALL data (suggest [datatables.net](http://datatables.net)/))
 * Use of strong UI elements, (tabs, accordion, sliders, overlays, etc.)
